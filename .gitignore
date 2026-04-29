@@ -1,0 +1,18 @@
+# Local source and temporary build folders
+source/
+source_private/
+build/
+tmp/
+*.blend
+*.blend1
+*.crash.txt
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

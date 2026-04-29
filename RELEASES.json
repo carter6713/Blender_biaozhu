@@ -1,0 +1,29 @@
+[
+  {
+    "name": "AIGC 展馆标注工具",
+    "version": "8.0.0",
+    "file": "dist/aigc_pavilion_annotation_v8_compiled.zip",
+    "size_bytes": 126843,
+    "sha256": "9e0079f4da42b2082e87088d8c986d801609c3bc17068b58f3323d0e20fc0666",
+    "blender": "5.0.1",
+    "tested": true
+  },
+  {
+    "name": "3D 资产标注工具",
+    "version": "1.6.0",
+    "file": "dist/asset_annotation_tool_compiled.zip",
+    "size_bytes": 37645,
+    "sha256": "74c1ed070cbc17ffa6303bd1c67aefa7e7b6bc4a6684072c33613de460e8cf7d",
+    "blender": "5.0.1",
+    "tested": true
+  },
+  {
+    "name": "展馆平面图生成器",
+    "version": "1.2.0",
+    "file": "dist/floorplan_generator-1.2.0_compiled.zip",
+    "size_bytes": 17370,
+    "sha256": "9f5d661859f01549f7917b389d63d04085f747427f76e935e523ed7cd30ef929",
+    "blender": "5.0.1",
+    "tested": true
+  }
+]
