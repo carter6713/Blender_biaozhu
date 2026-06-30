@@ -1,19 +1,19 @@
 [
   {
     "name": "AIGC 展馆标注工具",
-    "version": "8.0.0",
-    "file": "dist/aigc_pavilion_annotation_v8_compiled.zip",
-    "size_bytes": 126843,
-    "sha256": "9e0079f4da42b2082e87088d8c986d801609c3bc17068b58f3323d0e20fc0666",
+    "version": "9.0.0",
+    "file": "dist/aigc_pavilion_annotation_v9_compiled.zip",
+    "size_bytes": 130628,
+    "sha256": "e96f2ecd0edf3981f4b9f80b750161f7f63326e77a117fd90be6fb971684be92",
     "blender": "5.0.1",
     "tested": true
   },
   {
     "name": "3D 资产标注工具",
-    "version": "1.6.0",
+    "version": "2.1.0",
     "file": "dist/asset_annotation_tool_compiled.zip",
-    "size_bytes": 37645,
-    "sha256": "74c1ed070cbc17ffa6303bd1c67aefa7e7b6bc4a6684072c33613de460e8cf7d",
+    "size_bytes": 34358,
+    "sha256": "dde4972a89e47b9ac05e5cc39a7cd43219c09eae0e0bb4847d58b100462b4dbb",
     "blender": "5.0.1",
     "tested": true
   },

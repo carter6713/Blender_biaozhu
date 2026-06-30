@@ -19,8 +19,8 @@
 
 | 插件 | Blender 位置 |
 | --- | --- |
-| AIGC 展馆标注工具 v8.0 | `3D View > Sidebar > 展馆标注` |
-| 3D 资产标注工具 v1.6 | `3D View > Sidebar > 资产标注` |
+| AIGC 展馆标注工具 v9.0 | `3D View > Sidebar > 展馆标注` |
+| 3D 资产标注工具 v2.1 | `3D View > Sidebar > 资产标注` |
 | 展馆平面图生成器 v1.2.0 | `3D View > Sidebar > 平面图` |
 
 ## 常见问题
