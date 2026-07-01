@@ -4,12 +4,12 @@
 
 ### Changed
 
-- 更新 3D 资产标注工具至 v2.1.2，撤销单独的 `陶瓷` 选项，改为新增 `瓷盘`、`瓷碗`、`瓷瓶`、`磁装饰`、`陶瓷工艺`、`黑茶`、`制茶工艺`、`茶具`。
+- 更新 3D 资产标注工具至 v2.1.3，将 `瓷盘`、`瓷碗`、`瓷瓶`、`磁装饰`、`陶瓷工艺`、`黑茶`、`制茶工艺`、`茶具` 加入“资产类型”，并将 `陶瓷` 加入“3D资产名称”。
 
 ### Verified
 
 - 使用 Blender 5.0.1 自带 Python 3.11.13 重新编译 `asset_annotation_tool_compiled.zip`，并更新发布清单 SHA256。
-- 使用 Blender 5.0.1 `--factory-startup` 后台加载新 zip，确认新增细分类选项存在且插件可正常 register/unregister。
+- 使用 Blender 5.0.1 `--factory-startup` 后台加载新 zip，确认资产类型和资产名称新增项位置正确，且插件可正常 register/unregister。
 
 ## 2026-05-27
 
