@@ -10,10 +10,10 @@
   },
   {
     "name": "3D 资产标注工具",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "file": "dist/asset_annotation_tool_compiled.zip",
-    "size_bytes": 34358,
-    "sha256": "dde4972a89e47b9ac05e5cc39a7cd43219c09eae0e0bb4847d58b100462b4dbb",
+    "size_bytes": 34313,
+    "sha256": "e9f65ca85552052ef89c419b29aab1904c4ea25605d41bdf93ddcc65dddf5db9",
     "blender": "5.0.1",
     "tested": true
   },

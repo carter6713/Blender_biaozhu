@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-07-01
+
+### Changed
+
+- 更新 3D 资产标注工具至 v2.1.1，资产名称下拉列表新增 `陶瓷`。
+
+### Verified
+
+- 使用 Blender 5.0.1 自带 Python 3.11.13 重新编译 `asset_annotation_tool_compiled.zip`，并更新发布清单 SHA256。
+- 使用 Blender 5.0.1 `--factory-startup` 后台加载新 zip，确认 `ceramic / 陶瓷` 选项存在且插件可正常 register/unregister。
+
 ## 2026-05-27
 
 ### Changed
