@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-07-13
+
+### Changed
+
+- 更新 3D 资产标注工具至 v2.1.4，“资产类型”新增北斗航天相关类别：`宇航员`、`卫星`、`空间站`、`返回舱`、`火箭`、`雷达`、`探险车`、`导弹`、`航天飞机`、`天文望远镜`。
+- “资产类型”新增陶瓷类类别：`电瓷`。
+
+### Verified
+
+- 使用 Blender 5.0.1 自带 Python 3.11.13 重新编译 `asset_annotation_tool_compiled.zip`，并更新发布清单 SHA256。
+- 使用 Blender 5.0.1 `--factory-startup` 后台加载新 zip，确认新增资产类型存在且插件可正常 register/unregister。
+
 ## 2026-07-01
 
 ### Changed

@@ -7,7 +7,7 @@
 | 插件 | 安装包 | 适用 Blender | 状态 |
 | --- | --- | --- | --- |
 | AIGC 展馆标注工具 v9.0 | [`dist/aigc_pavilion_annotation_v9_compiled.zip`](dist/aigc_pavilion_annotation_v9_compiled.zip) | 5.0.1 | 已测试 |
-| 3D 资产标注工具 v2.1.3 | [`dist/asset_annotation_tool_compiled.zip`](dist/asset_annotation_tool_compiled.zip) | 5.0.1 | 已测试 |
+| 3D 资产标注工具 v2.1.4 | [`dist/asset_annotation_tool_compiled.zip`](dist/asset_annotation_tool_compiled.zip) | 5.0.1 | 已测试 |
 | 展馆平面图生成器 v1.2.0 | [`dist/floorplan_generator-1.2.0_compiled.zip`](dist/floorplan_generator-1.2.0_compiled.zip) | 5.0.1 | 已测试 |
 
 ## 安装方式
