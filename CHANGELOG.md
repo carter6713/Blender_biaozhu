@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-07-29
+
+### Changed
+
+- 更新 3D 资产标注工具至 v2.1.5，“资产类型”新增家具类别：`沙发`、`床`、`椅子`、`茶几`、`衣柜`、`床头柜`、`桌子`。
+
+### Verified
+
+- 使用 Blender 5.0.1 自带 Python 3.11.13 重新编译 `asset_annotation_tool_compiled.zip`，并更新发布清单 SHA256。
+- 使用 Blender 5.0.1 `--factory-startup` 后台加载新 zip，确认新增家具资产类型存在且插件可正常 register/unregister。
+
 ## 2026-07-13
 
 ### Changed
